@@ -1,0 +1,1 @@
+This is the landing page for all Tech Journals created over the course of SEC-335 Ethical Hacking
