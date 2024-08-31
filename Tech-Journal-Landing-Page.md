@@ -1,1 +1,3 @@
-This is the landing page for all Tech Journals created over the course of SEC-335 Ethical Hacking
+This is the landing page for all Tech Journals created over the course of SEC-335 Ethical Hacking!
+
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2301-August-27-2024-Passive-Info-Gathering---Tools) to reach Tech Journal #01 on Passive Information Gathering and useful tools for it.
