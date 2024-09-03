@@ -23,6 +23,13 @@ To run a UDP scan, or -sU, the user must be elevated to root, more details of th
 ![image](https://github.com/user-attachments/assets/4067f8df-2f45-465b-93d5-1a0c99e846d0)
 
 
+Below is an image providing a brief explanation of the different reasons behind using different kinds of nmap scans. 
+
+![image](https://github.com/user-attachments/assets/a8c65845-476d-4f8e-ac75-14527a886021)
+
+
+
+
 
 
  
