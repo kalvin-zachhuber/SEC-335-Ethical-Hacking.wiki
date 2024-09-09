@@ -27,6 +27,10 @@ Below is an image providing a brief explanation of the different reasons behind 
 
 ![image](https://github.com/user-attachments/assets/a8c65845-476d-4f8e-ac75-14527a886021)
 
+[Link](https://docs.google.com/document/d/1RG7mdd63golL8WuoT2uU1MBrA0CFSwtjdzk1VHxGJdw/edit?usp=sharing) to my Submission Document where I go over useful bash scripts used in my Host Discovery activity, with screenshots of bash script used and more
+
+
+
 
 
 
