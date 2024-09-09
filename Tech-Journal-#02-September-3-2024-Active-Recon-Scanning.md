@@ -29,7 +29,7 @@ Below is an image providing a brief explanation of the different reasons behind 
 
 [Link](https://docs.google.com/document/d/1RG7mdd63golL8WuoT2uU1MBrA0CFSwtjdzk1VHxGJdw/edit?usp=sharing) to my Submission Document where I go over useful bash scripts used in my Host Discovery activity, with screenshots of bash script used and more
 
-
+In this activity above, I struggled with formatting the bash scripts into deployable scripts rather than single liners, I was unable to get ranges to parse for things like ip 10.0.5.x-x, as well as minor struggles with sending the outputs of my one liners into a new file. 
 
 
 
