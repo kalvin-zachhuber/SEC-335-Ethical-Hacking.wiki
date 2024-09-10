@@ -78,15 +78,20 @@ Combining:
 nmap -p 22,80,443,8000-9000 <target>
 Scans ports 22, 80, 443, and the range from 8000 to 9000.
 Examples of -p in action:
+
 Scanning Specific Ports:
 
 nmap -p 22,80,443 example.com: Scans only ports 22, 80, and 443 on the host example.com.
+
 Scanning a Range of Ports:
 
 nmap -p 1000-2000 example.com: Scans all ports between 1000 and 2000 on example.com.
+
 Scanning All Ports:
 
 nmap -p- example.com: Scans all 65,535 ports on example.com.
+
+
 The -p option is particularly useful when you know which ports you want to target or when you want to perform a comprehensive scan of all possible ports on a system.
 
 
