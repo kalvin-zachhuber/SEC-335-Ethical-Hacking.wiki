@@ -3,7 +3,7 @@ Professor Palgigu
 SEC-335
 9-10-2024
 
-In this lab we are learning more about port scanning as a whole, This tech journal primarily consists of the content from the second lab, linked [here](https://champlain.instructure.com/courses/2276622/assignments/35027004).
+In these labs we are learning more about port scanning as a whole, This tech journal primarily consists of the content from the second lab, linked [here](https://champlain.instructure.com/courses/2276622/assignments/35027004). My first lab is linked [here](https://docs.google.com/document/d/1bsLYel6kpnY1-NrmK5YTb16nWnLSjzHU1JHT-D2-ewY/edit?usp=sharing) and contains my thoughts on the first processes we discussed.
 
 After working through deliverable 1, I began to research on how to enable remote desktop services for my windows 10 system. I did this by navigation to Start > Settings > System > Remote Desktop, and enabling the service, as seen below. I then did a quick google search to find the RDP TCP port that windows uses for my nmap scan, which was that of port 3389.
 
