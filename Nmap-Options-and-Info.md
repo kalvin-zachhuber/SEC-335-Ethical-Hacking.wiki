@@ -57,26 +57,32 @@ Using --traceroute is useful for network diagnostics, understanding network topo
 **-p:** The -p option in Nmap is used to specify the ports you want to scan. By default, Nmap scans the 1,000 most commonly used ports, but with the -p option, you can customize this to scan specific ports or a range of ports.
 
 Usage of -p:
+
 Single Port:
 
 nmap -p 80 <target>
 Scans only port 80 on the target.
+
 Multiple Ports:
 
 nmap -p 22,80,443 <target>
 Scans ports 22, 80, and 443 on the target.
+
 Port Range:
 
 nmap -p 1-100 <target>
 Scans all ports from 1 to 100 on the target.
+
 All Ports:
 
 nmap -p- <target>
 Scans all 65,535 ports (from 1 to 65,535) on the target.
+
 Combining:
 
 nmap -p 22,80,443,8000-9000 <target>
 Scans ports 22, 80, 443, and the range from 8000 to 9000.
+
 Examples of -p in action:
 
 Scanning Specific Ports:
