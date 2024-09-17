@@ -5,3 +5,5 @@ Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Te
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2302-September-3-2024-Active-Recon---Scanning) to reach Tech Journal #02 on Active Recon / Scanning.
 
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%233-September-10-2024-Port-Scanning) to reach Tech Journal #03 on Port Scanning
+
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2304-September-17-2024-DNS-Enumeration) to reach Tech Journal #04 on DNS Enumeration
