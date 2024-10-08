@@ -41,3 +41,6 @@ The hashcat syntax is quite a bit different, with options being necessary to spe
 
 [Link](https://www.cyberciti.biz/faq/understanding-etcshadow-file/) to that.
 
+**Reflection**
+
+This lab went very smoothly! Learning how hashing works and how passwords are stored makes things such as password generators a bit more understandable for me. Thumbs up all around.
