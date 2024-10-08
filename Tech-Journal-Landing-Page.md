@@ -9,3 +9,5 @@ Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Te
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2304-September-17-2024-DNS-Enumeration) to reach Tech Journal #04 on DNS Enumeration
 
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2305-Exploiting-Cupcake,-Root-and-User-Compromise) to reach Tech Journal #05 on User / Root Compromise
+
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2306-October-8-2024-Password-Guessing,-CEWL,-RSMANGLER,-and-HYDRA) to reach Tech Journal #06 on Password Guessing using CEWl RSMANGLER and HYDRA
