@@ -14,5 +14,8 @@ Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Te
 
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2307-October-8-2024-Password-Cracking-JtR,-Unshadow,-Hashcat) to reach Tech Journal #07 on Password Cracking using john the ripper, unshadow, and hashcat services
 
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2308-October-20-2024-Exploiting-Pippin-Lab) to reach Tech Journal #08 on my Exploiting Pippin lab, highlighting a few different methods of attacking and exploiting a webserver
+
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2309-October-25-2024-Weevely-Documentation) to reach Tech Journal #09 on Weevely, how to use it, and how I used it to complete my week #08 lab / activity
 
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2310,-October-29-2024-Reverse-Webshells) to reach Tech Journal #10 on Webshells and Reverse Webshells, creating them with python3 scripts, php files, or Windows cmd / powershell
