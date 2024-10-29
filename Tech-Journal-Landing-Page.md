@@ -11,3 +11,8 @@ Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Te
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2305-Exploiting-Cupcake,-Root-and-User-Compromise) to reach Tech Journal #05 on User / Root Compromise
 
 Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2306-October-8-2024-Password-Guessing,-CEWL,-RSMANGLER,-and-HYDRA) to reach Tech Journal #06 on Password Guessing using CEWL RSMANGLER and HYDRA
+
+
+
+
+Click [here](https://github.com/kalvin-zachhuber/SEC-335-Ethical-Hacking/wiki/Tech-Journal-%2310,-October-29-2024-Reverse-Webshells) to reach Tech Journal #10 on Webshells and Reverse Webshells, creating them with python3 scripts, php files, or Windows cmd / powershell
