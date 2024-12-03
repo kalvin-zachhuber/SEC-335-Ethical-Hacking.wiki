@@ -45,3 +45,6 @@ With every exploit, there are options to configure. Make sure to set not only th
 Than when finished configuring, use:
 
 **exploit**
+
+
+For a more in depth explanation use my lab document [here](https://docs.google.com/document/d/16hAISY5B9TQSe4OX_3Ooqo-r3hdwmv9WT2vCGtveTg0/edit?usp=sharing) as it contains better examples and usage demonstration. 
